@@ -1,0 +1,11 @@
+# compiled files (run.bat creates them again)
+out/
+*.class
+
+# personal files - not part of the project code
+VIVA_NOTES.md
+VIVA_DETAILED_GUIDE.md
+agrisync_backup.csv
+
+# editor settings
+.vscode/
